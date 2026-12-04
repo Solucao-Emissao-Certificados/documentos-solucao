@@ -64,3 +64,6 @@ Os principais artefatos presentes neste repositório incluem:
 ---
 
 📘 *Repositório integrante da organização “Solução para Emissão de Certificados”, desenvolvido no curso de Ciência da Computação do CEUB.*
+
+## Participações sprint 2
+- **Lucas Daniel** -> testou o sistema backend no dia 20/11/2926, e testou a nova funcionalidade docker em seu pc no dia 22/11/2026
